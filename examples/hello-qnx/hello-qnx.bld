@@ -1,0 +1,23 @@
+# hello-qnx.bld — mkifs buildfile for a QEMU x86_64 image (QNX 8.0).
+# Build the image with the SDP:  mkifs -v hello-qnx.bld hello-qnx.ifs
+# Boot it in QEMU:  qemu-system-x86_64 -kernel hello-qnx.ifs -m 512
+[virtual=x86_64 +compress] .bootstrap = {
+    startup-bios
+    PATH=/proc/boot procnto -vv
+}
+
+[+script] .script = {
+    devc-ser8250 -e -b115200 0x3f8,4 &
+    reopen
+    [+session] PATH=:/proc/boot:/usr/bin esh
+}
+
+[type=link] /dev/console=/dev/ser1
+[type=link] /usr/lib/ldqnx.so.2=/proc/boot/libc.so
+libc.so
+
+[data=copy]
+devc-ser8250
+esh
+hello_resmgr
+hello_client

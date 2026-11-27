@@ -1,0 +1,23 @@
+$ python3 -m qnx_doctor init /tmp/demo-hello-qnx --name demo-hello-qnx && python3 -m qnx_doctor check /tmp/demo-hello-qnx
+Scaffolded 'demo-hello-qnx' in /tmp/demo-hello-qnx:
+  src/hello_resmgr.c
+  src/hello_client.c
+  Makefile
+  src/Makefile
+  demo-hello-qnx.bld
+  README.md
+  .gitignore
+Note: building it needs QNX SDP 8.0 (free via QNX Everywhere). Run `qnx-doctor check <dir>` to audit it.
+qnx-doctor: /tmp/demo-hello-qnx
+build: make  platforms: x86_64, aarch64le  files scanned: 2
+result: OK  (0 errors, 0 warnings, 0 info)
+
+QNX API inventory:
+  [ipc] dispatch_block, dispatch_context_alloc, dispatch_create, dispatch_handler
+  [procmgr] procmgr_ability
+  [resmgr] iofunc_attr_init, iofunc_func_init, iofunc_read_verify, resmgr_attach
+
+No findings — the project looks clean.
+
+Note: qnx-doctor is a static host-side audit. It does not run mkifs or qcc (those need a QNX SDP license).
+$

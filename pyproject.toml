@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qnx-doctor"
+version = "1.0.0"
+description = "A host-side auditor for QNX 8.0 projects: structure checks, QNX API inventory, portability pitfalls, and mkifs buildfile validation."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ahmad Jamaluddin Faseh" }]
+requires-python = ">=3.9"
+keywords = ["qnx", "neutrino", "rtos", "static-analysis", "developer-tools"]
+
+[project.scripts]
+qnx-doctor = "qnx_doctor.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["qnx_doctor*"]

@@ -1,0 +1,1117 @@
+{
+ "seg-01-hook.mp3": [
+  {
+   "w": "Your",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "w": "code",
+   "start": 0.3,
+   "end": 0.58
+  },
+  {
+   "w": "compiles",
+   "start": 0.58,
+   "end": 1.2
+  },
+  {
+   "w": "on",
+   "start": 1.2,
+   "end": 1.4
+  },
+  {
+   "w": "Linux,",
+   "start": 1.4,
+   "end": 1.74
+  },
+  {
+   "w": "then",
+   "start": 2.4,
+   "end": 2.6
+  },
+  {
+   "w": "QNX",
+   "start": 2.6,
+   "end": 3.32
+  },
+  {
+   "w": "says",
+   "start": 3.32,
+   "end": 3.58
+  },
+  {
+   "w": "no.",
+   "start": 3.58,
+   "end": 3.86
+  }
+ ],
+ "seg-02-problem.mp3": [
+  {
+   "w": "Porting",
+   "start": 0.0,
+   "end": 0.46
+  },
+  {
+   "w": "to",
+   "start": 0.46,
+   "end": 0.58
+  },
+  {
+   "w": "QNX",
+   "start": 0.58,
+   "end": 1.2
+  },
+  {
+   "w": "usually",
+   "start": 1.2,
+   "end": 1.7
+  },
+  {
+   "w": "fails",
+   "start": 1.7,
+   "end": 2.2
+  },
+  {
+   "w": "late.",
+   "start": 2.2,
+   "end": 2.6
+  },
+  {
+   "w": "A",
+   "start": 3.34,
+   "end": 3.4
+  },
+  {
+   "w": "call",
+   "start": 3.4,
+   "end": 3.64
+  },
+  {
+   "w": "that",
+   "start": 3.64,
+   "end": 3.8
+  },
+  {
+   "w": "works",
+   "start": 3.8,
+   "end": 4.06
+  },
+  {
+   "w": "on",
+   "start": 4.06,
+   "end": 4.28
+  },
+  {
+   "w": "Linux",
+   "start": 4.28,
+   "end": 4.58
+  },
+  {
+   "w": "does",
+   "start": 4.58,
+   "end": 4.94
+  },
+  {
+   "w": "not",
+   "start": 4.94,
+   "end": 5.12
+  },
+  {
+   "w": "exist",
+   "start": 5.12,
+   "end": 5.52
+  },
+  {
+   "w": "on",
+   "start": 5.52,
+   "end": 5.76
+  },
+  {
+   "w": "the",
+   "start": 5.76,
+   "end": 5.86
+  },
+  {
+   "w": "target.",
+   "start": 5.86,
+   "end": 6.24
+  },
+  {
+   "w": "A",
+   "start": 7.06,
+   "end": 7.18
+  },
+  {
+   "w": "server",
+   "start": 7.18,
+   "end": 7.46
+  },
+  {
+   "w": "that",
+   "start": 7.46,
+   "end": 7.68
+  },
+  {
+   "w": "never",
+   "start": 7.68,
+   "end": 7.92
+  },
+  {
+   "w": "replies",
+   "start": 7.92,
+   "end": 8.46
+  },
+  {
+   "w": "leaves",
+   "start": 8.46,
+   "end": 8.94
+  },
+  {
+   "w": "its",
+   "start": 8.94,
+   "end": 9.16
+  },
+  {
+   "w": "client",
+   "start": 9.16,
+   "end": 9.58
+  },
+  {
+   "w": "waiting",
+   "start": 9.58,
+   "end": 9.94
+  },
+  {
+   "w": "forever,",
+   "start": 9.94,
+   "end": 10.44
+  },
+  {
+   "w": "and",
+   "start": 11.14,
+   "end": 11.38
+  },
+  {
+   "w": "the",
+   "start": 11.38,
+   "end": 11.48
+  },
+  {
+   "w": "image",
+   "start": 11.48,
+   "end": 11.8
+  },
+  {
+   "w": "builder",
+   "start": 11.8,
+   "end": 12.14
+  },
+  {
+   "w": "silently",
+   "start": 12.14,
+   "end": 12.7
+  },
+  {
+   "w": "ignores",
+   "start": 12.7,
+   "end": 13.28
+  },
+  {
+   "w": "a",
+   "start": 13.28,
+   "end": 13.44
+  },
+  {
+   "w": "typo",
+   "start": 13.44,
+   "end": 13.96
+  },
+  {
+   "w": "so",
+   "start": 13.96,
+   "end": 14.3
+  },
+  {
+   "w": "the",
+   "start": 14.3,
+   "end": 14.42
+  },
+  {
+   "w": "board",
+   "start": 14.42,
+   "end": 14.68
+  },
+  {
+   "w": "never",
+   "start": 14.68,
+   "end": 14.94
+  },
+  {
+   "w": "boots.",
+   "start": 14.94,
+   "end": 15.36
+  },
+  {
+   "w": "You",
+   "start": 16.24,
+   "end": 16.34
+  },
+  {
+   "w": "find",
+   "start": 16.34,
+   "end": 16.58
+  },
+  {
+   "w": "out",
+   "start": 16.58,
+   "end": 16.78
+  },
+  {
+   "w": "after",
+   "start": 16.78,
+   "end": 17.08
+  },
+  {
+   "w": "hours",
+   "start": 17.08,
+   "end": 17.46
+  },
+  {
+   "w": "of",
+   "start": 17.46,
+   "end": 17.72
+  },
+  {
+   "w": "work,",
+   "start": 17.72,
+   "end": 18.12
+  },
+  {
+   "w": "not",
+   "start": 18.5,
+   "end": 18.8
+  },
+  {
+   "w": "before.",
+   "start": 18.8,
+   "end": 19.24
+  }
+ ],
+ "seg-03-solution.mp3": [
+  {
+   "w": "QNX",
+   "start": 0.0,
+   "end": 0.62
+  },
+  {
+   "w": "Doctor",
+   "start": 0.62,
+   "end": 1.04
+  },
+  {
+   "w": "checks",
+   "start": 1.04,
+   "end": 1.36
+  },
+  {
+   "w": "your",
+   "start": 1.36,
+   "end": 1.58
+  },
+  {
+   "w": "project",
+   "start": 1.58,
+   "end": 1.98
+  },
+  {
+   "w": "on",
+   "start": 1.98,
+   "end": 2.2
+  },
+  {
+   "w": "your",
+   "start": 2.2,
+   "end": 2.3
+  },
+  {
+   "w": "laptop",
+   "start": 2.3,
+   "end": 2.7
+  },
+  {
+   "w": "before",
+   "start": 2.7,
+   "end": 3.24
+  },
+  {
+   "w": "you",
+   "start": 3.24,
+   "end": 3.46
+  },
+  {
+   "w": "ever",
+   "start": 3.46,
+   "end": 3.76
+  },
+  {
+   "w": "touch",
+   "start": 3.76,
+   "end": 4.06
+  },
+  {
+   "w": "a",
+   "start": 4.06,
+   "end": 4.2
+  },
+  {
+   "w": "target.",
+   "start": 4.2,
+   "end": 4.54
+  },
+  {
+   "w": "One",
+   "start": 5.22,
+   "end": 5.44
+  },
+  {
+   "w": "command.",
+   "start": 5.44,
+   "end": 5.78
+  },
+  {
+   "w": "It",
+   "start": 6.3,
+   "end": 6.36
+  },
+  {
+   "w": "finds",
+   "start": 6.36,
+   "end": 6.66
+  },
+  {
+   "w": "the",
+   "start": 6.66,
+   "end": 6.88
+  },
+  {
+   "w": "Linux",
+   "start": 6.88,
+   "end": 7.14
+  },
+  {
+   "w": "only",
+   "start": 7.14,
+   "end": 7.48
+  },
+  {
+   "w": "calls,",
+   "start": 7.48,
+   "end": 7.92
+  },
+  {
+   "w": "the",
+   "start": 8.36,
+   "end": 8.4
+  },
+  {
+   "w": "missing",
+   "start": 8.4,
+   "end": 8.66
+  },
+  {
+   "w": "replies,",
+   "start": 8.66,
+   "end": 9.18
+  },
+  {
+   "w": "the",
+   "start": 9.82,
+   "end": 9.9
+  },
+  {
+   "w": "broken",
+   "start": 9.9,
+   "end": 10.2
+  },
+  {
+   "w": "build",
+   "start": 10.2,
+   "end": 10.52
+  },
+  {
+   "w": "files,",
+   "start": 10.52,
+   "end": 11.0
+  },
+  {
+   "w": "and",
+   "start": 11.56,
+   "end": 11.72
+  },
+  {
+   "w": "tells",
+   "start": 11.72,
+   "end": 11.94
+  },
+  {
+   "w": "you",
+   "start": 11.94,
+   "end": 12.12
+  },
+  {
+   "w": "the",
+   "start": 12.12,
+   "end": 12.22
+  },
+  {
+   "w": "QNX",
+   "start": 12.22,
+   "end": 12.8
+  },
+  {
+   "w": "way",
+   "start": 12.8,
+   "end": 13.02
+  },
+  {
+   "w": "to",
+   "start": 13.02,
+   "end": 13.16
+  },
+  {
+   "w": "fix",
+   "start": 13.16,
+   "end": 13.4
+  },
+  {
+   "w": "each",
+   "start": 13.4,
+   "end": 13.66
+  },
+  {
+   "w": "one.",
+   "start": 13.66,
+   "end": 13.96
+  }
+ ],
+ "seg-04a-bad.mp3": [
+  {
+   "w": "Here's",
+   "start": 0.0,
+   "end": 0.4
+  },
+  {
+   "w": "a",
+   "start": 0.4,
+   "end": 0.52
+  },
+  {
+   "w": "real",
+   "start": 0.52,
+   "end": 0.78
+  },
+  {
+   "w": "project",
+   "start": 0.78,
+   "end": 1.3
+  },
+  {
+   "w": "with",
+   "start": 1.3,
+   "end": 1.56
+  },
+  {
+   "w": "real",
+   "start": 1.56,
+   "end": 1.9
+  },
+  {
+   "w": "bugs.",
+   "start": 1.9,
+   "end": 2.34
+  },
+  {
+   "w": "QNX",
+   "start": 3.14,
+   "end": 3.52
+  },
+  {
+   "w": "Doctor",
+   "start": 3.52,
+   "end": 3.88
+  },
+  {
+   "w": "finds",
+   "start": 3.88,
+   "end": 4.32
+  },
+  {
+   "w": "5",
+   "start": 4.32,
+   "end": 4.7
+  },
+  {
+   "w": "errors",
+   "start": 4.7,
+   "end": 5.16
+  },
+  {
+   "w": "and",
+   "start": 5.16,
+   "end": 5.4
+  },
+  {
+   "w": "12",
+   "start": 5.4,
+   "end": 5.78
+  },
+  {
+   "w": "warnings.",
+   "start": 5.78,
+   "end": 6.26
+  },
+  {
+   "w": "Epaul",
+   "start": 7.04,
+   "end": 7.6
+  },
+  {
+   "w": "and",
+   "start": 7.6,
+   "end": 7.7
+  },
+  {
+   "w": "Inotify",
+   "start": 7.7,
+   "end": 8.34
+  },
+  {
+   "w": "do",
+   "start": 8.34,
+   "end": 8.64
+  },
+  {
+   "w": "not",
+   "start": 8.64,
+   "end": 8.88
+  },
+  {
+   "w": "exist",
+   "start": 8.88,
+   "end": 9.3
+  },
+  {
+   "w": "on",
+   "start": 9.3,
+   "end": 9.54
+  },
+  {
+   "w": "QNX.",
+   "start": 9.54,
+   "end": 10.26
+  },
+  {
+   "w": "Use",
+   "start": 10.84,
+   "end": 11.1
+  },
+  {
+   "w": "Inotify",
+   "start": 11.1,
+   "end": 11.88
+  },
+  {
+   "w": "instead.",
+   "start": 11.88,
+   "end": 12.24
+  },
+  {
+   "w": "This",
+   "start": 13.22,
+   "end": 13.56
+  },
+  {
+   "w": "server",
+   "start": 13.56,
+   "end": 13.88
+  },
+  {
+   "w": "receives",
+   "start": 13.88,
+   "end": 14.28
+  },
+  {
+   "w": "a",
+   "start": 14.28,
+   "end": 14.52
+  },
+  {
+   "w": "message",
+   "start": 14.52,
+   "end": 14.78
+  },
+  {
+   "w": "and",
+   "start": 14.78,
+   "end": 15.1
+  },
+  {
+   "w": "never",
+   "start": 15.1,
+   "end": 15.4
+  },
+  {
+   "w": "replies.",
+   "start": 15.4,
+   "end": 15.84
+  },
+  {
+   "w": "Its",
+   "start": 16.64,
+   "end": 16.76
+  },
+  {
+   "w": "client",
+   "start": 16.76,
+   "end": 17.16
+  },
+  {
+   "w": "would",
+   "start": 17.16,
+   "end": 17.38
+  },
+  {
+   "w": "wait",
+   "start": 17.38,
+   "end": 17.6
+  },
+  {
+   "w": "forever.",
+   "start": 17.6,
+   "end": 18.02
+  },
+  {
+   "w": "The",
+   "start": 18.86,
+   "end": 18.98
+  },
+  {
+   "w": "build",
+   "start": 18.98,
+   "end": 19.18
+  },
+  {
+   "w": "file",
+   "start": 19.18,
+   "end": 19.48
+  },
+  {
+   "w": "has",
+   "start": 19.48,
+   "end": 19.78
+  },
+  {
+   "w": "no",
+   "start": 19.78,
+   "end": 20.04
+  },
+  {
+   "w": "bootstrap",
+   "start": 20.04,
+   "end": 20.66
+  },
+  {
+   "w": "section,",
+   "start": 20.66,
+   "end": 21.12
+  },
+  {
+   "w": "and",
+   "start": 21.48,
+   "end": 21.68
+  },
+  {
+   "w": "the",
+   "start": 21.68,
+   "end": 21.8
+  },
+  {
+   "w": "image",
+   "start": 21.8,
+   "end": 22.1
+  },
+  {
+   "w": "would",
+   "start": 22.1,
+   "end": 22.32
+  },
+  {
+   "w": "never",
+   "start": 22.32,
+   "end": 22.6
+  },
+  {
+   "w": "boot.",
+   "start": 22.6,
+   "end": 22.94
+  }
+ ],
+ "seg-04b-good.mp3": [
+  {
+   "w": "Now",
+   "start": 0.0,
+   "end": 0.34
+  },
+  {
+   "w": "the",
+   "start": 0.34,
+   "end": 0.5
+  },
+  {
+   "w": "same",
+   "start": 0.5,
+   "end": 0.72
+  },
+  {
+   "w": "project",
+   "start": 0.72,
+   "end": 1.2
+  },
+  {
+   "w": "fixed.",
+   "start": 1.2,
+   "end": 1.86
+  },
+  {
+   "w": "Zero",
+   "start": 2.36,
+   "end": 2.88
+  },
+  {
+   "w": "errors,",
+   "start": 2.88,
+   "end": 3.28
+  },
+  {
+   "w": "zero",
+   "start": 3.66,
+   "end": 4.08
+  },
+  {
+   "w": "warnings.",
+   "start": 4.08,
+   "end": 4.44
+  }
+ ],
+ "seg-04c-init.mp3": [
+  {
+   "w": "And",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "w": "a",
+   "start": 0.32,
+   "end": 0.4
+  },
+  {
+   "w": "fresh",
+   "start": 0.4,
+   "end": 0.64
+  },
+  {
+   "w": "project",
+   "start": 0.64,
+   "end": 1.24
+  },
+  {
+   "w": "scaffolded",
+   "start": 1.24,
+   "end": 2.16
+  },
+  {
+   "w": "in",
+   "start": 2.16,
+   "end": 2.3
+  },
+  {
+   "w": "one",
+   "start": 2.3,
+   "end": 2.56
+  },
+  {
+   "w": "command,",
+   "start": 2.56,
+   "end": 2.98
+  },
+  {
+   "w": "Audits",
+   "start": 3.52,
+   "end": 3.96
+  },
+  {
+   "w": "Clean",
+   "start": 3.96,
+   "end": 4.22
+  },
+  {
+   "w": "2.",
+   "start": 4.22,
+   "end": 4.54
+  }
+ ],
+ "seg-05a-rules.mp3": [
+  {
+   "w": "22",
+   "start": 0.0,
+   "end": 0.5
+  },
+  {
+   "w": "rules,",
+   "start": 0.5,
+   "end": 0.96
+  },
+  {
+   "w": "each",
+   "start": 1.38,
+   "end": 1.66
+  },
+  {
+   "w": "linked",
+   "start": 1.66,
+   "end": 1.98
+  },
+  {
+   "w": "to",
+   "start": 1.98,
+   "end": 2.26
+  },
+  {
+   "w": "the",
+   "start": 2.26,
+   "end": 2.36
+  },
+  {
+   "w": "QNX",
+   "start": 2.36,
+   "end": 2.94
+  },
+  {
+   "w": "documentation.",
+   "start": 2.94,
+   "end": 3.5
+  }
+ ],
+ "seg-05b-nodeps.mp3": [
+  {
+   "w": "No",
+   "start": 0.0,
+   "end": 0.44
+  },
+  {
+   "w": "dependencies.",
+   "start": 0.44,
+   "end": 1.08
+  },
+  {
+   "w": "Pure",
+   "start": 1.56,
+   "end": 2.08
+  },
+  {
+   "w": "Python.",
+   "start": 2.08,
+   "end": 2.54
+  }
+ ],
+ "seg-05c-ci.mp3": [
+  {
+   "w": "and",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "w": "exit",
+   "start": 0.32,
+   "end": 0.64
+  },
+  {
+   "w": "codes",
+   "start": 0.64,
+   "end": 0.98
+  },
+  {
+   "w": "built",
+   "start": 0.98,
+   "end": 1.28
+  },
+  {
+   "w": "for",
+   "start": 1.28,
+   "end": 1.52
+  },
+  {
+   "w": "CI,",
+   "start": 1.52,
+   "end": 1.92
+  },
+  {
+   "w": "so",
+   "start": 2.44,
+   "end": 2.56
+  },
+  {
+   "w": "a",
+   "start": 2.56,
+   "end": 2.7
+  },
+  {
+   "w": "bad",
+   "start": 2.7,
+   "end": 2.94
+  },
+  {
+   "w": "port",
+   "start": 2.94,
+   "end": 3.3
+  },
+  {
+   "w": "never",
+   "start": 3.3,
+   "end": 3.72
+  },
+  {
+   "w": "merges.",
+   "start": 3.72,
+   "end": 4.24
+  }
+ ],
+ "seg-06-cta.mp3": [
+  {
+   "w": "QNX",
+   "start": 0.0,
+   "end": 0.7
+  },
+  {
+   "w": "Doctor.",
+   "start": 0.7,
+   "end": 1.14
+  },
+  {
+   "w": "Catch",
+   "start": 1.88,
+   "end": 2.16
+  },
+  {
+   "w": "QNX",
+   "start": 2.16,
+   "end": 2.84
+  },
+  {
+   "w": "porting",
+   "start": 2.84,
+   "end": 3.28
+  },
+  {
+   "w": "bugs",
+   "start": 3.28,
+   "end": 3.52
+  },
+  {
+   "w": "on",
+   "start": 3.52,
+   "end": 3.8
+  },
+  {
+   "w": "your",
+   "start": 3.8,
+   "end": 3.9
+  },
+  {
+   "w": "laptop",
+   "start": 3.9,
+   "end": 4.34
+  },
+  {
+   "w": "before",
+   "start": 4.34,
+   "end": 4.8
+  },
+  {
+   "w": "you",
+   "start": 4.8,
+   "end": 5.0
+  },
+  {
+   "w": "ever",
+   "start": 5.0,
+   "end": 5.3
+  },
+  {
+   "w": "touch",
+   "start": 5.3,
+   "end": 5.64
+  },
+  {
+   "w": "a",
+   "start": 5.64,
+   "end": 5.78
+  },
+  {
+   "w": "target.",
+   "start": 5.78,
+   "end": 6.1
+  },
+  {
+   "w": "Built",
+   "start": 6.82,
+   "end": 7.08
+  },
+  {
+   "w": "for",
+   "start": 7.08,
+   "end": 7.34
+  },
+  {
+   "w": "the",
+   "start": 7.34,
+   "end": 7.42
+  },
+  {
+   "w": "QNX",
+   "start": 7.42,
+   "end": 8.0
+  },
+  {
+   "w": "Global",
+   "start": 8.0,
+   "end": 8.32
+  },
+  {
+   "w": "Hackathon.",
+   "start": 8.32,
+   "end": 9.04
+  },
+  {
+   "w": "Free",
+   "start": 9.56,
+   "end": 9.94
+  },
+  {
+   "w": "and",
+   "start": 9.94,
+   "end": 10.42
+  },
+  {
+   "w": "open",
+   "start": 10.42,
+   "end": 10.72
+  },
+  {
+   "w": "source.",
+   "start": 10.72,
+   "end": 11.08
+  }
+ ]
+}

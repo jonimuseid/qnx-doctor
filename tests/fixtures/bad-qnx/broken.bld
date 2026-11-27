@@ -1,0 +1,22 @@
+# broken.bld — a buildfile with deliberate errors (test fixture).
+# No .bootstrap section, a backslash continuation, two attribute
+# groups on one line, and an unbalanced brace.
+[virtual=x86_64 +compress] .script = {
+    devc-ser8250 -e -b115200 0x3f8,4 &
+    reopen
+    [+session] PATH=:/proc/boot esh
+}
+
+[uid=5] [gid=5] somefile
+[unknownattr=1] anotherfile
+[code=uip data=copy perms=+r,+x] seedres
+libm.so
+nonexistent-binary-xyz
+server#no space before this hash
+[data=copy] \
+server
+
+# a comment ending with a backslash is fine (it is a comment) \
+[type=link] /dev/console
+[+script] .unclosed = {
+    esh

@@ -1,0 +1,22 @@
+# good.bld — a valid mkifs buildfile (test fixture).
+# Grammar from the QNX 8.0 mkifs documentation.
+[virtual=x86_64 +compress] .bootstrap = {
+    startup-bios
+    PATH=/proc/boot procnto -vv
+}
+
+[+script] .script = {
+    devc-ser8250 -e -b115200 0x3f8,4 &
+    reopen
+    [+session] PATH=:/proc/boot esh
+}
+
+[type=link] /dev/console=/dev/ser1
+[type=link] /usr/lib/ldqnx.so.2=/proc/boot/libc.so
+libc.so
+
+[data=copy]
+devc-ser8250
+esh
+server
+client

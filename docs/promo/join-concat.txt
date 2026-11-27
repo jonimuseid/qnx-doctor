@@ -1,0 +1,3 @@
+file '/home/hatch/workspace/qnx-hackathon/repo/docs/promo/intro.mp4'
+file '/home/hatch/workspace/qnx-hackathon/repo/docs/promo/demo.mp4'
+file '/home/hatch/workspace/qnx-hackathon/repo/docs/promo/outro.mp4'

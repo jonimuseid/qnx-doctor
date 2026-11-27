@@ -1,0 +1,16 @@
+$ python3 -m qnx_doctor check tests/fixtures/good-qnx
+qnx-doctor: /home/hatch/workspace/qnx-hackathon/repo/tests/fixtures/good-qnx
+build: make  platforms: aarch64le  files scanned: 2
+result: OK  (0 errors, 0 warnings, 0 info)
+
+QNX markers found:
+  + server.pinfo — QNX usage-message (.pinfo) metadata
+
+QNX API inventory:
+  [ipc] ChannelCreate, MsgReceive, MsgReply, MsgSend, name_attach, name_open
+  [procmgr] procmgr_ability
+
+No findings — the project looks clean.
+
+Note: qnx-doctor is a static host-side audit. It does not run mkifs or qcc (those need a QNX SDP license).
+$

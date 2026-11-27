@@ -1,0 +1,36 @@
+$ python3 -m qnx_doctor check tests/fixtures/bad-qnx
+qnx-doctor: /home/hatch/workspace/qnx-hackathon/repo/tests/fixtures/bad-qnx
+build: make  platforms: none found  files scanned: 1
+result: FAIL  (5 errors, 12 warnings, 1 info)
+
+QNX API inventory:
+  [interrupt] InterruptAttach
+  [ipc] ChannelCreate, MsgReceive
+
+Findings:
+  [ERROR] PRJ001 . — No QNX build markers found
+          No Makefile/CMake/Momentics file references QNX_HOST, QNX_TARGET, qcc, or any QNX-specific file. The project does not show how it builds for QNX 8.0.
+  [ERROR] BLD002 broken.bld:1 — No .bootstrap section in buildfile: No '.bootstrap' section: a bootable image needs [virtual=<cpu>,...] .bootstrap = { startup-*, procnto, ... }.
+  [ERROR] BLD008 broken.bld:10 — Two attribute groups on one line: Only one attribute group [...] is allowed per line (mkifs ignores the second group).
+  [ERROR] BLD005 broken.bld:16 — Backslash line continuation in buildfile: Backslash line continuation is not allowed in mkifs buildfiles (use one entry per line).
+  [ERROR] BLD001 broken.bld:21 — Unbalanced braces in buildfile: Unbalanced opening brace '{' opened on line 21 and never closed (1 open).
+  [WARN] PRJ004 . — No target CPU declared
+          No x86_64 or aarch64le target was found in the build files. Declare PLATFORM (Makefile) or CMAKE_SYSTEM_PROCESSOR (CMake).
+  [WARN] BLD011 broken.bld:10 — Buildfile lists a file that is not in the project: File 'somefile' is listed in the buildfile but was not found in the project tree (and is not a
+ stock QNX system binary).
+  [WARN] BLD007 broken.bld:11 — Unknown buildfile attribute: Unknown buildfile attribute 'unknownattr=1' (mkifs silently ignores unknown attributes — likely a typo).
+  [WARN] BLD011 broken.bld:11 — Buildfile lists a file that is not in the project: File 'anotherfile' is listed in the buildfile but was not found in the project tree (and is no
+t a stock QNX system binary).
+  [WARN] BLD011 broken.bld:14 — Buildfile lists a file that is not in the project: File 'nonexistent-binary-xyz' is listed in the buildfile but was not found in the project tree
+ (and is not a stock QNX system binary).
+  [WARN] BLD006 broken.bld:15 — Comment '#' without a preceding space: Comment '#' must be preceded by a space in mkifs buildfiles.
+  [WARN] BLD009 broken.bld:20 — [type=link] without target=source: [type=link] needs 'target=source' (e.g. [type=link] /dev/console=/dev/ser1).
+  [WARN] API001 src/server.c:14 — Linux-only API used (not available on QNX): epoll_create1() — use ionotify(), select() or poll() on QNX.
+  [WARN] API001 src/server.c:15 — Linux-only API used (not available on QNX): inotify_init() — use ionotify() or stat() polling on QNX.
+  [WARN] API004 src/server.c:25 — Unregistered sigevent (QNX 7.1+ secure events): SIGEV_* event initialized without MsgRegisterEvent().
+  [WARN] API005 src/server.c:28 — Privileged call without a matching procmgr ability: InterruptAttach() needs PROCMGR_AID_INTERRUPT via procmgr_ability().
+  [WARN] API003 src/server.c:34 — MsgReceive without MsgReply in the same function: main() calls MsgReceive* but never replies.
+  [INFO] API002 src/server.c:19 — Review-worthy call (fork/system/popen): fork() — exists on QNX but is heavy; prefer spawn() or posix_spawn() in real-time code.
+
+Note: qnx-doctor is a static host-side audit. It does not run mkifs or qcc (those need a QNX SDP license).
+$
